@@ -1,0 +1,100 @@
+#root {
+  max-width: none;
+  margin: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+@media (max-width: 1480px) {
+  #root {
+    padding: 1.5rem;
+  }
+}
+@media (max-width: 1024px) {
+  #root {
+    padding: 1.25rem;
+  }
+}
+@media (max-width: 768px) {
+  #root {
+    padding: 1rem;
+  }
+}
+@media (max-width: 480px) {
+  #root {
+    padding: 0.75rem;
+  }
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+@media (max-width: 768px) {
+  .logo {
+    height: 4.5em;
+    padding: 1em;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    height: 3.5em;
+    padding: 0.75em;
+  }
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 1.25em;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 1em;
+  }
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.productcards:focus {
+  border: none !important;
+  outline: none !important;
+}
+
+.productcards:hover {
+  border: none !important;
+  outline: none !important;
+}
